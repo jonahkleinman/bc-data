@@ -1,0 +1,1199 @@
+{
+  "2026-12-01": {
+    "date": "2026-12-01",
+    "has_unpublished_menus": false,
+    "menu_info": {
+      "name": "Lunch - 2026-12-01"
+    },
+    "menu_items": [
+      {
+        "id": "manual-2026-12-01-0",
+        "date": "2026-12-01",
+        "position": 0,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-01-0",
+          "name": "Chicken Fajita",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-01-1",
+        "date": "2026-12-01",
+        "position": 1,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-01-1",
+          "name": "Vegetable Fajita",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-01-2",
+        "date": "2026-12-01",
+        "position": 2,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-01-2",
+          "name": "Fiesta Rice",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-01-3",
+        "date": "2026-12-01",
+        "position": 3,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-01-3",
+          "name": "Guacamole",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-01-4",
+        "date": "2026-12-01",
+        "position": 4,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-01-4",
+          "name": "Tomato & Corn Salsa",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      }
+    ]
+  },
+  "2026-12-02": {
+    "date": "2026-12-02",
+    "has_unpublished_menus": false,
+    "menu_info": {
+      "name": "Lunch - 2026-12-02"
+    },
+    "menu_items": [
+      {
+        "id": "manual-2026-12-02-0",
+        "date": "2026-12-02",
+        "position": 0,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-02-0",
+          "name": "Beef Brisket",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-02-1",
+        "date": "2026-12-02",
+        "position": 1,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-02-1",
+          "name": "BBQ Tofu",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-02-2",
+        "date": "2026-12-02",
+        "position": 2,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-02-2",
+          "name": "Roasted Carrots",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-02-3",
+        "date": "2026-12-02",
+        "position": 3,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-02-3",
+          "name": "Mashed Potatoes",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      }
+    ]
+  },
+  "2026-12-03": {
+    "date": "2026-12-03",
+    "has_unpublished_menus": false,
+    "menu_info": {
+      "name": "Lunch - 2026-12-03"
+    },
+    "menu_items": [
+      {
+        "id": "manual-2026-12-03-0",
+        "date": "2026-12-03",
+        "position": 0,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-03-0",
+          "name": "Mojo Pork",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-03-1",
+        "date": "2026-12-03",
+        "position": 1,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-03-1",
+          "name": "Portobello Mojo",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-03-2",
+        "date": "2026-12-03",
+        "position": 2,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-03-2",
+          "name": "Black Beans & Rice",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-03-3",
+        "date": "2026-12-03",
+        "position": 3,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-03-3",
+          "name": "Sweet Plantain",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      }
+    ]
+  },
+  "2026-12-04": {
+    "date": "2026-12-04",
+    "has_unpublished_menus": false,
+    "menu_info": {
+      "name": "Lunch - 2026-12-04"
+    },
+    "menu_items": [
+      {
+        "id": "manual-2026-12-04-0",
+        "date": "2026-12-04",
+        "position": 0,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-04-0",
+          "name": "Chicken Tenders",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-04-1",
+        "date": "2026-12-04",
+        "position": 1,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-04-1",
+          "name": "Lentil Stew",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-04-2",
+        "date": "2026-12-04",
+        "position": 2,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-04-2",
+          "name": "Broccoli with Lemon",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-04-3",
+        "date": "2026-12-04",
+        "position": 3,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-04-3",
+          "name": "Roasted Sweet Potatoes",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      }
+    ]
+  },
+  "2026-12-07": {
+    "date": "2026-12-07",
+    "has_unpublished_menus": false,
+    "menu_info": {
+      "name": "Lunch - 2026-12-07"
+    },
+    "menu_items": [
+      {
+        "id": "manual-2026-12-07-0",
+        "date": "2026-12-07",
+        "position": 0,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-07-0",
+          "name": "Pasta with Pomodoro Sauce",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-07-1",
+        "date": "2026-12-07",
+        "position": 1,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-07-1",
+          "name": "\"Meatballs\" Quinoa Cauliflower",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-07-2",
+        "date": "2026-12-07",
+        "position": 2,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-07-2",
+          "name": "Garlic Bread",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-07-3",
+        "date": "2026-12-07",
+        "position": 3,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-07-3",
+          "name": "Swiss Chard",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      }
+    ]
+  },
+  "2026-12-08": {
+    "date": "2026-12-08",
+    "has_unpublished_menus": false,
+    "menu_info": {
+      "name": "Lunch - 2026-12-08"
+    },
+    "menu_items": [
+      {
+        "id": "manual-2026-12-08-0",
+        "date": "2026-12-08",
+        "position": 0,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-08-0",
+          "name": "Chicken Drumstick",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-08-1",
+        "date": "2026-12-08",
+        "position": 1,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-08-1",
+          "name": "Cauliflower Steak",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-08-2",
+        "date": "2026-12-08",
+        "position": 2,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-08-2",
+          "name": "Broccoli with Garlic",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-08-3",
+        "date": "2026-12-08",
+        "position": 3,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-08-3",
+          "name": "Roasted Potato Wedges",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      }
+    ]
+  },
+  "2026-12-09": {
+    "date": "2026-12-09",
+    "has_unpublished_menus": false,
+    "menu_info": {
+      "name": "Lunch - 2026-12-09"
+    },
+    "menu_items": [
+      {
+        "id": "manual-2026-12-09-0",
+        "date": "2026-12-09",
+        "position": 0,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-09-0",
+          "name": "Ground Beef",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-09-1",
+        "date": "2026-12-09",
+        "position": 1,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-09-1",
+          "name": "Spinach & Black Bean Enchiladas",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-09-2",
+        "date": "2026-12-09",
+        "position": 2,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-09-2",
+          "name": "Guacamole",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-09-3",
+        "date": "2026-12-09",
+        "position": 3,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-09-3",
+          "name": "Fiesta Rice",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      }
+    ]
+  },
+  "2026-12-10": {
+    "date": "2026-12-10",
+    "has_unpublished_menus": false,
+    "menu_info": {
+      "name": "Lunch - 2026-12-10"
+    },
+    "menu_items": [
+      {
+        "id": "manual-2026-12-10-0",
+        "date": "2026-12-10",
+        "position": 0,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-10-0",
+          "name": "General Tso Chicken",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-10-1",
+        "date": "2026-12-10",
+        "position": 1,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-10-1",
+          "name": "Sweet Chili Tofu",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-10-2",
+        "date": "2026-12-10",
+        "position": 2,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-10-2",
+          "name": "Bok Choy",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-10-3",
+        "date": "2026-12-10",
+        "position": 3,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-10-3",
+          "name": "Lo Mein Noodle",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      }
+    ]
+  },
+  "2026-12-11": {
+    "date": "2026-12-11",
+    "has_unpublished_menus": false,
+    "menu_info": {
+      "name": "Lunch - 2026-12-11"
+    },
+    "menu_items": [
+      {
+        "id": "manual-2026-12-11-0",
+        "date": "2026-12-11",
+        "position": 0,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-11-0",
+          "name": "Pepperoni Pizza",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-11-1",
+        "date": "2026-12-11",
+        "position": 1,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-11-1",
+          "name": "Cheese Pizza",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-11-2",
+        "date": "2026-12-11",
+        "position": 2,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-11-2",
+          "name": "Spinach & Ricotta Pizza",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-11-3",
+        "date": "2026-12-11",
+        "position": 3,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-11-3",
+          "name": "Broccoli",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      }
+    ]
+  },
+  "2026-12-14": {
+    "date": "2026-12-14",
+    "has_unpublished_menus": false,
+    "menu_info": {
+      "name": "Lunch - 2026-12-14"
+    },
+    "menu_items": [
+      {
+        "id": "manual-2026-12-14-0",
+        "date": "2026-12-14",
+        "position": 0,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-14-0",
+          "name": "Tortellini with Cheese and Marinara Sauce",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-14-1",
+        "date": "2026-12-14",
+        "position": 1,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-14-1",
+          "name": "Penne with Pomodoro Sauce",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-14-2",
+        "date": "2026-12-14",
+        "position": 2,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-14-2",
+          "name": "Brussels Sprouts",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-14-3",
+        "date": "2026-12-14",
+        "position": 3,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-14-3",
+          "name": "Root Vegetables",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      }
+    ]
+  },
+  "2026-12-15": {
+    "date": "2026-12-15",
+    "has_unpublished_menus": false,
+    "menu_info": {
+      "name": "Lunch - 2026-12-15"
+    },
+    "menu_items": [
+      {
+        "id": "manual-2026-12-15-0",
+        "date": "2026-12-15",
+        "position": 0,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-15-0",
+          "name": "Mojo Pork",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-15-1",
+        "date": "2026-12-15",
+        "position": 1,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-15-1",
+          "name": "Portobello Mojo",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-15-2",
+        "date": "2026-12-15",
+        "position": 2,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-15-2",
+          "name": "Black Beans",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-15-3",
+        "date": "2026-12-15",
+        "position": 3,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-15-3",
+          "name": "White Rice",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-15-4",
+        "date": "2026-12-15",
+        "position": 4,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-15-4",
+          "name": "Sweet Plantain",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      }
+    ]
+  },
+  "2026-12-16": {
+    "date": "2026-12-16",
+    "has_unpublished_menus": false,
+    "menu_info": {
+      "name": "Lunch - 2026-12-16"
+    },
+    "menu_items": [
+      {
+        "id": "manual-2026-12-16-0",
+        "date": "2026-12-16",
+        "position": 0,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-16-0",
+          "name": "Lemon Chicken",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-16-1",
+        "date": "2026-12-16",
+        "position": 1,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-16-1",
+          "name": "Grilled Tofu",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-16-2",
+        "date": "2026-12-16",
+        "position": 2,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-16-2",
+          "name": "Cauliflower",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-16-3",
+        "date": "2026-12-16",
+        "position": 3,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-16-3",
+          "name": "Roasted Potatoes",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      }
+    ]
+  },
+  "2026-12-17": {
+    "date": "2026-12-17",
+    "has_unpublished_menus": false,
+    "menu_info": {
+      "name": "Lunch - 2026-12-17"
+    },
+    "menu_items": [
+      {
+        "id": "manual-2026-12-17-0",
+        "date": "2026-12-17",
+        "position": 0,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-17-0",
+          "name": "Turkey Taco",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-17-1",
+        "date": "2026-12-17",
+        "position": 1,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-17-1",
+          "name": "Mushroom Taco",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-17-2",
+        "date": "2026-12-17",
+        "position": 2,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-17-2",
+          "name": "Fiesta Rice",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      },
+      {
+        "id": "manual-2026-12-17-3",
+        "date": "2026-12-17",
+        "position": 3,
+        "is_section_title": false,
+        "text": "",
+        "food": {
+          "id": "manual-2026-12-17-3",
+          "name": "Yellow Squash and Zucchini",
+          "description": "",
+          "icons": {
+            "food_icons": []
+          },
+          "rounded_nutrition_info": {
+            "calories": null
+          }
+        },
+        "price": null,
+        "category": null
+      }
+    ]
+  }
+}
